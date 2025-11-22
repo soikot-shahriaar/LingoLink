@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LingoLink - Learn a Language, Open a World</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <span class="learner-count">
+                        <i class="fas fa-users me-2"></i>
+                        Over 5 Million Learners
+                    </span>
+                </div>
+                <div class="col-md-6 text-end">
+                    <a href="#" class="login-btn">Login</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg">
+                <div class="navbar-brand">
+                    <i class="fas fa-comments me-2"></i>
+                    <span class="logo-text">LingoLink</span>
+                </div>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#languages">Languages</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#how-it-works">How It Works</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#pricing">Pricing</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#schools">Schools</a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="hero-title">Learn a Language, <span class="highlight">Open a World</span></h1>
+                    <p class="hero-subtitle">Join millions of learners worldwide and discover new cultures, opportunities, and connections through language learning.</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary btn-lg me-3">Start Learning Free</button>
+                        <button class="btn btn-outline-primary btn-lg">Take Our Quiz</button>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image">
+                        <div class="communication-scene">
+                            <div class="person person-1">
+                                <i class="fas fa-user-circle"></i>
+                                <span class="speech-bubble">¡Hola!</span>
+                            </div>
+                            <div class="person person-2">
+                                <i class="fas fa-user-circle"></i>
+                                <span class="speech-bubble">Bonjour!</span>
+                            </div>
+                            <div class="person person-3">
+                                <i class="fas fa-user-circle"></i>
+                                <span class="speech-bubble">こんにちは!</span>
+                            </div>
+                            <div class="globe">
+                                <i class="fas fa-globe"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Languages Offered -->
+    <section id="languages" class="languages-section">
+        <div class="container">
+            <h2 class="section-title">Languages We Offer</h2>
+            <p class="section-subtitle">Choose from 40+ languages and start your journey today</p>
+            
+            <div class="row">
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                    <div class="language-card">
+                        <div class="flag">🇪🇸</div>
+                        <h4>Spanish</h4>
+                        <p>500M+ speakers</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                    <div class="language-card">
+                        <div class="flag">🇫🇷</div>
+                        <h4>French</h4>
+                        <p>280M+ speakers</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                    <div class="language-card">
+                        <div class="flag">🇩🇪</div>
+                        <h4>German</h4>
+                        <p>100M+ speakers</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                    <div class="language-card">
+                        <div class="flag">🇯🇵</div>
+                        <h4>Japanese</h4>
+                        <p>125M+ speakers</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                    <div class="language-card">
+                        <div class="flag">🇨🇳</div>
+                        <h4>Chinese</h4>
+                        <p>1.1B+ speakers</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                    <div class="language-card">
+                        <div class="flag">🇮🇹</div>
+                        <h4>Italian</h4>
+                        <p>65M+ speakers</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                    <div class="language-card">
+                        <div class="flag">🇵🇹</div>
+                        <h4>Portuguese</h4>
+                        <p>260M+ speakers</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                    <div class="language-card">
+                        <div class="flag">🇰🇷</div>
+                        <h4>Korean</h4>
+                        <p>80M+ speakers</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <p class="section-subtitle">Three simple steps to fluency</p>
+            
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="step-card">
+                        <div class="step-number">1</div>
+                        <div class="step-icon">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <h4>Learn</h4>
+                        <p>Master vocabulary, grammar, and pronunciation with our interactive lessons designed by language experts.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="step-card">
+                        <div class="step-number">2</div>
+                        <div class="step-icon">
+                            <i class="fas fa-dumbbell"></i>
+                        </div>
+                        <h4>Practice</h4>
+                        <p>Reinforce your learning with fun exercises, games, and real-world scenarios that make practice enjoyable.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="step-card">
+                        <div class="step-number">3</div>
+                        <div class="step-icon">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <h4>Speak</h4>
+                        <p>Connect with native speakers and fellow learners to practice conversation and build confidence.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Quiz Section -->
+    <section class="quiz-section">
+        <div class="container">
+            <h2 class="section-title">Find Your Perfect Language</h2>
+            <p class="section-subtitle">Take our quick quiz to discover which language suits you best</p>
+            
+            <div class="quiz-container">
+                <div id="quiz" class="quiz">
+                    <div class="quiz-question" id="question-1">
+                        <h4>What's your main motivation for learning a language?</h4>
+                        <div class="quiz-options">
+                            <button class="quiz-option" data-answer="travel">🌍 Travel and explore new cultures</button>
+                            <button class="quiz-option" data-answer="career">💼 Advance my career</button>
+                            <button class="quiz-option" data-answer="family">👨‍👩‍👧‍👦 Connect with family or heritage</button>
+                            <button class="quiz-option" data-answer="hobby">🎨 Personal interest and hobby</button>
+                        </div>
+                    </div>
+                    
+                    <div class="quiz-question d-none" id="question-2">
+                        <h4>How much time can you dedicate to learning?</h4>
+                        <div class="quiz-options">
+                            <button class="quiz-option" data-answer="5min">5 minutes daily</button>
+                            <button class="quiz-option" data-answer="15min">15 minutes daily</button>
+                            <button class="quiz-option" data-answer="30min">30 minutes daily</button>
+                            <button class="quiz-option" data-answer="1hour">1+ hours daily</button>
+                        </div>
+                    </div>
+                    
+                    <div class="quiz-question d-none" id="question-3">
+                        <h4>What type of content interests you most?</h4>
+                        <div class="quiz-options">
+                            <button class="quiz-option" data-answer="conversation">🗣️ Real conversations</button>
+                            <button class="quiz-option" data-answer="grammar">📚 Grammar and structure</button>
+                            <button class="quiz-option" data-answer="culture">🎭 Culture and traditions</button>
+                            <button class="quiz-option" data-answer="business">💼 Business and professional</button>
+                        </div>
+                    </div>
+                    
+                    <div class="quiz-result d-none" id="quiz-result">
+                        <h4>Your Perfect Language Match!</h4>
+                        <div id="result-content"></div>
+                        <button class="btn btn-primary" onclick="restartQuiz()">Take Quiz Again</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Learners Say</h2>
+            <p class="section-subtitle">Real stories from real people achieving their language goals</p>
+            
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"LingoLink helped me learn Spanish in just 6 months! Now I can confidently travel to Latin America and connect with locals."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <div class="author-info">
+                                <h5>Sarah Johnson</h5>
+                                <span>Marketing Manager</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"The interactive lessons made learning Japanese fun and engaging. I never thought I could master such a complex language!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <div class="author-info">
+                                <h5>Michael Chen</h5>
+                                <span>Software Engineer</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Thanks to LingoLink, I got promoted at work! Learning French opened doors I never knew existed in my career."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <div class="author-info">
+                                <h5>Emma Rodriguez</h5>
+                                <span>International Relations</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="section-title">Choose Your Plan</h2>
+            <p class="section-subtitle">Start free, upgrade when you're ready</p>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-5 col-md-6 mb-4">
+                    <div class="pricing-card free">
+                        <div class="pricing-header">
+                            <h3>Free</h3>
+                            <div class="price">
+                                <span class="currency">$</span>
+                                <span class="amount">0</span>
+                                <span class="period">/month</span>
+                            </div>
+                        </div>
+                        <div class="pricing-features">
+                            <ul>
+                                <li><i class="fas fa-check"></i> 5 minutes daily lessons</li>
+                                <li><i class="fas fa-check"></i> Basic vocabulary</li>
+                                <li><i class="fas fa-check"></i> Progress tracking</li>
+                                <li><i class="fas fa-check"></i> Community access</li>
+                            </ul>
+                        </div>
+                        <button class="btn btn-outline-primary btn-lg w-100">Get Started Free</button>
+                    </div>
+                </div>
+                <div class="col-lg-5 col-md-6 mb-4">
+                    <div class="pricing-card premium">
+                        <div class="pricing-badge">Most Popular</div>
+                        <div class="pricing-header">
+                            <h3>Premium</h3>
+                            <div class="price">
+                                <span class="currency">$</span>
+                                <span class="amount">12</span>
+                                <span class="period">/month</span>
+                            </div>
+                        </div>
+                        <div class="pricing-features">
+                            <ul>
+                                <li><i class="fas fa-check"></i> Unlimited lessons</li>
+                                <li><i class="fas fa-check"></i> All languages</li>
+                                <li><i class="fas fa-check"></i> Speaking practice</li>
+                                <li><i class="fas fa-check"></i> Offline mode</li>
+                                <li><i class="fas fa-check"></i> Ad-free experience</li>
+                                <li><i class="fas fa-check"></i> Priority support</li>
+                            </ul>
+                        </div>
+                        <button class="btn btn-primary btn-lg w-100">Start Premium Trial</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download CTAs -->
+    <section class="download-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2>Download LingoLink</h2>
+                    <p>Learn on the go with our mobile app. Available on iOS and Android.</p>
+                    <div class="download-buttons">
+                        <a href="#" class="download-btn">
+                            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
+                        </a>
+                        <a href="#" class="download-btn">
+                            <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play">
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="phone-mockup">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-brand">
+                        <i class="fas fa-comments me-2"></i>
+                        <span>LingoLink</span>
+                    </div>
+                    <p>Connecting the world through language learning.</p>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Company</h5>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Help</h5>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Connect</h5>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bottom Bar -->
+    <div class="bottom-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p>&copy; 2025 LingoLink. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <p>Developed by <a href="https://RiverTheme.com" target="_blank" class="developer">RiverTheme</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
